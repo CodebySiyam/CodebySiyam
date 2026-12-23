@@ -16,8 +16,8 @@
 
 <p align="center">
   <sub>Left: stars, commits, pull requests and issues · Right: most used languages</sub><br/>
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=CodebySiyam&show_icons=true&bg_color=08151c&title_color=5eead4&text_color=cbd5e1&icon_color=bef264&hide_border=true" height="160" alt="GitHub stats"/>
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=CodebySiyam&layout=compact&bg_color=08151c&title_color=5eead4&text_color=cbd5e1&icon_color=bef264&hide_border=true" height="160" alt="Top languages"/>
+  <img src="./profile/stats.svg" height="160" alt="GitHub stats"/>
+  <img src="./profile/top-langs.svg" height="160" alt="Top languages"/>
 </p>
 
 ## 🤝 Let's Connect
